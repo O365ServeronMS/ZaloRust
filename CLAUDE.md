@@ -125,8 +125,3 @@ Phát hành lần hai trong cùng ngày thì lấy số của ngày hôm sau.
 2. Thêm `docs/release-notes/vYYYY.M.D.md` bằng tiếng Việt, theo mẫu các file cũ
    (tiêu đề `## Zalo vYYYY.M.D`, gạch đầu dòng mô tả thay đổi dưới góc nhìn người dùng).
 3. Chạy toàn bộ mục 3. Dừng lại, báo người dùng; họ tự push và push tag.
-
-## 9. Nghiên cứu Zalo desktop
-
-Chỉ làm khi người dùng yêu cầu. Trước khi bắt đầu, đọc `docs/research/zalo-desktop/README.md`
-(công cụ REA, cách làm, giới hạn bắt buộc).
